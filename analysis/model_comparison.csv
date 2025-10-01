@@ -1,0 +1,5 @@
+Model,Accuracy
+Baseline,0.93
+Random Forest,0.93
+XGBoost,0.925
+Neural Network,0.97
